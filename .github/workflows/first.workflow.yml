@@ -1,0 +1,22 @@
+on:
+    push:
+        branches:
+         - main
+
+jobs:
+    first-job:
+      runs-on: ubuntu-latest
+
+      steps:
+       - name: Print Welcome name
+         run: echo "Hey Rakzz"
+
+       - name: Check working Directory
+         run: pwd
+          
+       - name: Checking operationg system
+         run: uname -a
+
+       - name: Check today date
+         run: date
+
