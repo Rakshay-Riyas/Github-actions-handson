@@ -13,6 +13,9 @@ jobs:
         steps:
             - name: check python verison
               run: python --version
+
+            - name: Checkout repository
+              uses: actions/checkout@v4
               
             - name: Execute python Application
               run: python main.py
